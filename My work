@@ -44,8 +44,8 @@
       <tr>
       </tr>      
       <tr class="table-primary">
-        <td>  front-end</td>
-        <td>ส่วนหน้าของเว็บไซต์</td>
+        <td>  food</td>
+        <td>อาหาร</td>
       </tr>
       <tr class="table-success">
         <td>back-end</td>
@@ -136,15 +136,15 @@
     </select>
     <br>
     
-    <label for="sel2" class="form-label">Mutiple select list (hold shift to select more than one):</label>
-    <select multiple class="form-select" id="sel2" name="sellist2">
+    <label for="sel2" Size ="form-label">Mutiple select list (hold shift to select more than one):</label>
+    <select multiple Size ="form-select" id="sel2" name="sellist2">
       <option> ไซส์ s</option>
       <option>ไซส์ m</option>
       <option>ไซส์ L</option>
       <option>ไซส์ xl</option>
       <option>ไซส์ xxl</option>
     </select>
-    <button type="submit" class="btn btn-primary mt-3">Submit</button>
+    <button type="ยืนยัน" class="btn btn-primary mt-3">ยืนยัน</button>
   </form>
 </div>
 
